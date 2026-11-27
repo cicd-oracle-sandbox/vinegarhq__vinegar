@@ -1,0 +1,4 @@
+upstream: https://github.com/vinegarhq/vinegar
+commit: d6ed664aa93e471a0332d41d5f850f6ca6b02625
+license: GPL-3.0
+Unmodified snapshot except that .github/workflows was emptied.

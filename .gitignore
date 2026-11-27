@@ -1,0 +1,5 @@
+/vinegar
+/vendor
+*.gresource
+*.so
+*.mo
